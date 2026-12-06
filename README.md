@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-06 09:57 AM PST**
+Last scan with a successful source: **2026-12-06 11:08 AM PST**
 
-**2** active opportunities · **722** startups in scope · **22** sources attempted · **26** repeat observations merged
+**2** active opportunities · **722** startups in scope · **22** sources attempted · **28** repeat observations merged
 
 ## New in the latest scan
 
@@ -42,6 +42,7 @@ Company profiles and directory-reported team sizes. Check the company’s career
 
 - [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai) · Spring 2025 · 12 team size · AI Operators for financial services, from the front office to the…
 - [Polymath](https://www.ycombinator.com/companies/polymath) · Winter 2026 · 6 team size · Simulation environments for training &amp; evaluating autonomous agents
+- [SF Tensor](https://www.ycombinator.com/companies/sf-tensor) · Fall 2025 · 6 team size · Infrastructure for AI labs to focus on research.
 - [10x Science](https://www.ycombinator.com/companies/10x-science) · Winter 2026 · 5 team size · The AI-native platform for next-generation protein characterization.
 - [83 Sciences](https://www.ycombinator.com/companies/83-sciences) · Summer 2026 · 3 team size · AI-native materials discovery powered by unpublished experimental data
 - [Adentris](https://www.ycombinator.com/companies/adentris) · Spring 2025 · 5 team size · Real-time AI Compliance &amp; Revenue Integrity for Medical Providers
@@ -59,7 +60,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Blue](https://www.ycombinator.com/companies/blue) · Summer 2025 · 7 team size · AI rebuilt coding. We’re rebuilding the phone
 - [Bluejay](https://www.ycombinator.com/companies/bluejay) · Spring 2025 · 10 team size · Test, monitor, and improve your voice and chat AI agents
 - [Cactus](https://www.ycombinator.com/companies/oncactus) · Spring 2025 · 10 team size · All-In-One AI Growth Partner. Built for Trades.
-- [Chasi](https://www.ycombinator.com/companies/chasi) · Winter 2026 · 2 team size · AI Revenue Engine for the Equipment Industry
 
 ## Source health
 
