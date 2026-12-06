@@ -6,15 +6,13 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-05 09:05 PM PST**
+Last scan with a successful source: **2026-12-05 10:08 PM PST**
 
-**2** active opportunities · **722** startups in scope · **22** sources attempted · **2** repeat observations merged
+**2** active opportunities · **722** startups in scope · **22** sources attempted · **4** repeat observations merged
 
 ## New in the latest scan
 
-| Organization | Opportunity | Location | Eligibility | Score | Deadline |
-| --- | --- | --- | --- | ---: | --- |
-| Uplane | [AI Marketing Strategist Intern](https://jobs.ashbyhq.com/uplane/81f8563e-1159-4600-9167-99279b570e05) | San Francisco | Eligibility unclear | 53 | — |
+No matching opportunities.
 
 ## Bay Area startup openings
 
