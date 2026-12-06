@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-06 01:05 AM PST**
+Last scan with a successful source: **2026-12-06 02:06 AM PST**
 
-**2** active opportunities · **722** startups in scope · **22** sources attempted · **8** repeat observations merged
+**2** active opportunities · **722** startups in scope · **22** sources attempted · **10** repeat observations merged
 
 ## New in the latest scan
 
@@ -40,6 +40,7 @@ No matching opportunities.
 
 Company profiles and directory-reported team sizes. Check the company’s careers page for current openings.
 
+- [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai) · Spring 2025 · 12 team size · AI Operators for financial services, from the front office to the…
 - [10x Science](https://www.ycombinator.com/companies/10x-science) · Winter 2026 · 5 team size · The AI-native platform for next-generation protein characterization.
 - [83 Sciences](https://www.ycombinator.com/companies/83-sciences) · Summer 2026 · 3 team size · AI-native materials discovery powered by unpublished experimental data
 - [Adentris](https://www.ycombinator.com/companies/adentris) · Spring 2025 · 5 team size · Real-time AI Compliance &amp; Revenue Integrity for Medical Providers
@@ -59,7 +60,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Cactus](https://www.ycombinator.com/companies/oncactus) · Spring 2025 · 10 team size · All-In-One AI Growth Partner. Built for Trades.
 - [Chasi](https://www.ycombinator.com/companies/chasi) · Winter 2026 · 2 team size · AI Revenue Engine for the Equipment Industry
 - [Chestnut](https://www.ycombinator.com/companies/chestnut) · Spring 2025 · 2 team size · The first AI mortgage lender
-- [Clicks Health](https://www.ycombinator.com/companies/clicks-health) · Fall 2025 · 11 team size · AI agents for your healthcare back-office operations.
 
 ## Source health
 
