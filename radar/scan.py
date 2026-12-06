@@ -22,18 +22,51 @@ END = "<!-- radar:end -->"
 PACIFIC = ZoneInfo("America/Los_Angeles")
 
 
+BAY_AREA = re.compile(
+    r"\b(?:san francisco|bay area|silicon valley|berkeley|oakland|emeryville|alameda|"
+    r"san jose|santa clara|sunnyvale|cupertino|mountain view|palo alto|menlo park|"
+    r"redwood city|san mateo|foster city|burlingame|south san francisco|san bruno|"
+    r"fremont|milpitas|san leandro|hayward|walnut creek|san ramon|pleasanton|"
+    r"san rafael|richmond(?:,? ca(?:lifornia)?))\b|\bsf(?:,? ca)?$",
+    re.I,
+)
+
+
+def is_local_startup(company, max_size):
+    size = company.get("size")
+    return (type(size) is int and 0 < size <= max_size
+            and bool(BAY_AREA.search(company.get("location") or "")))
+
+
+def focused_boards(config, state):
+    configured = {board_id(board): board for board in config["boards"]}
+    discovered = state.get("boards", {})
+    max_size = config.get("bay_area_max_team_size")
+    if max_size is None:
+        return configured, discovered
+    companies = state.get("companies", {}).values()
+    profiles = {company["source"]: company for company in companies}
+    local_keys = {company.get("board") for company in companies if is_local_startup(company, max_size)}
+    return (
+        {key: board for key, board in configured.items()
+         if is_local_startup(profiles.get(board.get("profile"), board), max_size)},
+        {key: board for key, board in discovered.items() if key in local_keys},
+    )
+
+
 def scan(state, config, now):
     today = now.astimezone(PACIFIC).date()
     stamp = now.isoformat()
     records = state.setdefault("records", {})
     companies = state.setdefault("companies", {})
     health = state.setdefault("sources", {})
-    boards = {board_id(board): board for board in config["boards"]}
+    boards, local_discovered = focused_boards(config, state)
     discovered = state.setdefault("boards", {})
-    panels = {**discovered, **boards}
-    extra = sorted(discovered.keys() - boards.keys(),
+    panels = {**local_discovered, **boards}
+    extra = sorted(local_discovered.keys() - boards.keys(),
                    key=lambda key: (health.get(key, {}).get("attempt", ""), key))
     selected = {key: panels[key] for key in [*boards, *extra[:6]]}
+    max_size = config.get("bay_area_max_team_size")
     new_ids = set()
     duplicate_count = 0
     successes = 0
@@ -92,12 +125,16 @@ def scan(state, config, now):
         }
         # Only revisit a startup after the remaining companies have had a turn.
         candidates = sorted(companies.items(), key=lambda item: (
-            item[1].get("checked", ""), not item[1].get("hiring_signal"), item[0],
+            not item[1].get("hiring_signal"), item[1].get("checked", ""), item[0],
         ))
-        unchecked = [(url, company) for url, company in candidates if not company.get("board")]
+        unchecked = [
+            (url, company) for url, company in candidates
+            if not company.get("board")
+            and (max_size is None or is_local_startup(company, max_size))
+        ]
         checked = {
             url: executor.submit(discover_board, company)
-            for url, company in unchecked[:4]
+            for url, company in unchecked[:8]
         }
         for key, future in futures.items():
             ok, rows = result(key, future)
@@ -126,7 +163,7 @@ def scan(state, config, now):
     if successes:
         state["last_success"] = stamp
     state["duplicates"] = state.get("duplicates", 0) + duplicate_count
-    active, upcoming = current_records(state, now)
+    active, upcoming = current_records(state, now, config)
     # Deliver once when an opportunity first becomes viewable, including when a program opens.
     latest = []
     displayed = state.setdefault("displayed", [])
@@ -142,7 +179,11 @@ def scan(state, config, now):
     }))
 
 
-def current_records(state, now):
+def current_records(state, now, config=None):
+    local_sources = None
+    if config and config.get("bay_area_max_team_size") is not None:
+        configured, discovered = focused_boards(config, state)
+        local_sources = configured.keys() | discovered.keys()
     health = state["sources"]
     active_ids = {source: set(info.get("active", [])) for source, info in health.items()}
     fresh = {
@@ -157,6 +198,8 @@ def current_records(state, now):
             and row["external_id"] in active_ids[row["source"]]
             and row.get("deadline", today) >= today
             and row["status"] != "closed"
+            and (local_sources is None or row["category"] != "Jobs"
+                 or (row["source"] in local_sources and BAY_AREA.search(row["location"])))
         ]
         if not aliases:
             continue
@@ -191,22 +234,27 @@ def table(rows):
     return "\n".join(lines)
 
 
-def render(state, now):
-    active, upcoming = current_records(state, now)
+def render(state, now, config=None):
+    active, upcoming = current_records(state, now, config)
     rows = [row for _, row in active]
     latest = set(state.get("latest", []))
     today = now.astimezone(PACIFIC).date()
     horizon = (today + timedelta(days=14)).isoformat()
     last = state.get("last_success")
     last_scan = datetime.fromisoformat(last).astimezone(PACIFIC).strftime("%Y-%m-%d %I:%M %p %Z") if last else "Pending"
+    max_size = (config or {}).get("bay_area_max_team_size")
+    companies = list(state["companies"].values())
+    if max_size is not None:
+        companies = [company for company in companies if is_local_startup(company, max_size)]
     sections = [
         f"Last scan with a successful source: **{last_scan}**",
-        f"**{len(active)}** active opportunities · **{len(state['companies'])}** discovered startups · "
+        f"**{len(active)}** active opportunities · **{len(companies)}** startups in scope · "
         f"**{len(state['sources'])}** sources attempted · **{state['duplicates']}** repeat observations merged",
     ]
     for heading, entries in [
         ("New in the latest scan", [row for key, row in active if key in latest]),
-        ("Highest-ranked active opportunities", rows),
+        ("Bay Area startup openings" if max_size is not None else "Highest-ranked active opportunities",
+         [row for row in rows if row["category"] == "Jobs"] if max_size is not None else rows),
         ("Undergraduate research and early-career programs", [
             row for row in rows if row["category"] != "Jobs" or re.search(r"research|fellow|apprentice", row["title"], re.I)
         ]),
@@ -214,12 +262,20 @@ def render(state, now):
         ("Deadlines in the next 14 days", [row for row in rows if row.get("deadline", "9999") <= horizon]),
     ]:
         sections.append(f"## {heading}\n\n{table(entries[:15])}")
-    leads = sorted(state["companies"].values(), key=lambda company: not company.get("hiring_signal"))[:12]
+    technical = re.compile(r"\b(?:ai|agents?|data|analytics|robotics|machine learning|developer tools)\b", re.I)
+    leads = sorted(companies, key=lambda company: (
+        not company.get("hiring_signal"),
+        not technical.search(company.get("description") or ""),
+        not company.get("board"),
+        company["company"].casefold(),
+    ))[:20]
     if leads:
-        sections.append("## Startup discovery\n\nCompanies from accelerator directories for further research. "
+        heading = "Small Bay Area startups to watch" if max_size is not None else "Startup discovery"
+        sections.append(f"## {heading}\n\nCompany profiles and directory-reported team sizes. "
                         "Check the company’s careers page for current openings.\n\n" + "\n".join(
             f"- [{cell(company['company'])}]({quote(company['source'], safe=':/-')}) · "
-            f"{cell(company['batch'])} · {cell(company['description'] or company['industry'] or '')}"
+            f"{cell(company['batch'])} · {cell(company['size'] or 'Unknown')} team size · "
+            f"{cell(company['description'] or company['industry'] or '')}"
             for company in leads
         ))
     errors = [(source, info) for source, info in state["sources"].items() if info.get("error")]
@@ -234,12 +290,13 @@ def main():
     signal.alarm(80)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     now = datetime.now(timezone.utc)
-    scan(state, json.loads(CONFIG.read_text()), now)
+    config = json.loads(CONFIG.read_text())
+    scan(state, config, now)
     before, separator, remainder = README.read_text().partition(START)
     _, end, after = remainder.partition(END)
     if not separator or not end:
         raise ValueError("README markers missing")
-    README.write_text(f"{before}{START}\n\n{render(state, now)}\n\n{END}{after}")
+    README.write_text(f"{before}{START}\n\n{render(state, now, config)}\n\n{END}{after}")
     temporary = STATE.with_suffix(".tmp")
     temporary.write_text(json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n")
     temporary.replace(STATE)
