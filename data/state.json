@@ -2366,6 +2366,8 @@
     },
     "https://exonic.ai": {
       "batch": "Fall 2025",
+      "check_error": "HTTPError",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Exonic",
       "description": "Exonic is an AI-native cell and gene therapeutics company. ",
       "hiring_signal": true,
@@ -2377,6 +2379,8 @@
     },
     "https://experientiallabs.ai": {
       "batch": "Summer 2026",
+      "check_error": "HTTPError",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Experiential Labs",
       "description": "Open source AI gateway that turns your traffic into better models",
       "hiring_signal": true,
@@ -2421,6 +2425,8 @@
     },
     "https://fenrock.ai/": {
       "batch": "Winter 2026",
+      "check_error": "HTTPError",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Fenrock AI",
       "description": "AI agents for banks",
       "hiring_signal": true,
@@ -2443,6 +2449,8 @@
     },
     "https://fifthdoor.com": {
       "batch": "Fall 2025",
+      "check_error": "HTTPError",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Fifth Door",
       "description": "Create and play games with AI",
       "hiring_signal": true,
@@ -2520,6 +2528,8 @@
     },
     "https://floot.com": {
       "batch": "Summer 2025",
+      "check_error": "HTTPError",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Floot",
       "description": "The app platform inside Claude and ChatGPT.",
       "hiring_signal": true,
@@ -2586,6 +2596,7 @@
     },
     "https://fort.cx": {
       "batch": "Winter 2026",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Fort",
       "description": "Strength Tracking Wearable",
       "hiring_signal": true,
@@ -2674,6 +2685,7 @@
     },
     "https://generalastro.com/": {
       "batch": "Winter 2026",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "General Astronautics",
       "description": "Superintelligent space Robots",
       "hiring_signal": true,
@@ -2740,6 +2752,7 @@
     },
     "https://getbluejay.ai/": {
       "batch": "Spring 2025",
+      "checked": "2026-12-06T11:03:39.550709+00:00",
       "company": "Bluejay",
       "description": "Test, monitor, and improve your voice and chat AI agents",
       "hiring_signal": true,
@@ -11819,9 +11832,9 @@
     "18a620bc68d04fb49068b2cafc4808d1",
     "324b29cbea49439eb37033660e4324b3"
   ],
-  "duplicates": 10,
-  "last_attempt": "2026-12-06T10:06:01.444680+00:00",
-  "last_success": "2026-12-06T10:06:01.444680+00:00",
+  "duplicates": 12,
+  "last_attempt": "2026-12-06T11:03:39.550709+00:00",
+  "last_success": "2026-12-06T11:03:39.550709+00:00",
   "latest": [],
   "records": {
     "0d20302975eb4d61be04cf7c82705d1c": {
@@ -13430,51 +13443,51 @@
   "sources": {
     "ashby:avent-industrial-inc": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b3f30e622cf715e5d61a6d5610908f739ce14d77782d61d3968b4c5b5e3ba5b5\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:cosmic-robotics": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b9d49aeb3b1184b326f881581fd919585028774f01543dfeb9fde8f542fe0b86\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:eloquentai": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:c2d2f9dd23ba1064c151546cc9dc8f08f03618ccd6238d723e95a5bf2131a5d1\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:flai": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:c0f1aae8e840bfe86ddbae5e671fe87ba99d7aa0f2ed803d1acb6fa8488cd29a\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:idler": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:0d8bf9b9bbe00edd4a8c9d0b520e80c6eba9c5e55350e6fb06f101a922d47676\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:lapel": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:e6db89696e56e260fcb12b5ea13181c68ff2ea2fe08c98ae2310b8b04b75c6eb\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:perplexity": {
       "active": [
@@ -13490,11 +13503,11 @@
     },
     "ashby:polymath": {
       "active": [],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:f450c8b32b1ec1ae1f0ec901bd11cdcb21d97232fb2651be3ebbe23d52463d03\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "ashby:ramp": {
       "active": [
@@ -13516,11 +13529,11 @@
         "ashby:uplane:49df14a1-3321-4e82-b85f-d0ecc51ef982",
         "ashby:uplane:81f8563e-1159-4600-9167-99279b570e05"
       ],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:4975f053321f98c0d86ecf0397ed17286a7c423c6a7a2e203ec53aecf68fa8ea\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "greenhouse:databricks": {
       "active": [
@@ -13574,52 +13587,52 @@
       "success": "2026-12-06T04:55:44.462055+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2025.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-Modified-Since": "Sun, 06 Dec 2026 04:56:20 GMT",
         "If-None-Match": "\"6b14eaf4-3e211\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2026.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-Modified-Since": "Sun, 06 Dec 2026 04:56:21 GMT",
         "If-None-Match": "\"6b14eaf5-6c1fb\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "https://yc-oss.github.io/api/batches/spring-2025.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-Modified-Since": "Sun, 06 Dec 2026 04:56:21 GMT",
         "If-None-Match": "\"6b14eaf5-3a7da\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2025.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-Modified-Since": "Sun, 06 Dec 2026 04:56:21 GMT",
         "If-None-Match": "\"6b14eaf5-47334\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2026.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
-        "If-Modified-Since": "Sun, 06 Dec 2026 04:56:20 GMT",
-        "If-None-Match": "\"6b14eaf4-60dbc\""
+        "If-Modified-Since": "Sun, 06 Dec 2026 04:56:21 GMT",
+        "If-None-Match": "\"6b14eaf5-60dbc\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "https://yc-oss.github.io/api/batches/winter-2026.json": {
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {
         "If-Modified-Since": "Sun, 06 Dec 2026 04:56:20 GMT",
         "If-None-Match": "\"6b14eaf4-530c0\""
       },
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "lever:zoox": {
       "active": [
@@ -13654,17 +13667,17 @@
       "active": [
         "suli:Summer 2027"
       ],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {},
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     },
     "program:urap": {
       "active": [
         "urap:Spring 2027"
       ],
-      "attempt": "2026-12-06T10:06:01.444680+00:00",
+      "attempt": "2026-12-06T11:03:39.550709+00:00",
       "headers": {},
-      "success": "2026-12-06T10:06:01.444680+00:00"
+      "success": "2026-12-06T11:03:39.550709+00:00"
     }
   }
 }
