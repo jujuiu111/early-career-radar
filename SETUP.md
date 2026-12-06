@@ -15,8 +15,8 @@ The workflow uses GitHub’s built-in token with contents write permission for t
 
 | Source | Access | MVP coverage |
 | --- | --- | --- |
-| Greenhouse, Lever, Ashby | Public employer job-board APIs | Six seed boards and compatible ATS boards linked from reviewed startup sites |
-| YC OSS | Published community directory API | Two recent cohorts polled hourly. A rotating subset of startup sites is checked for ATS links |
+| Greenhouse, Lever, Ashby | Public employer job-board APIs | Verified seed boards and compatible ATS boards linked from small Bay Area startup sites |
+| YC OSS | Published community directory API | YC cohorts polled hourly. Discovery rotates through Bay Area companies within the configured team size limit |
 | Berkeley URAP | Public official program page | Dated undergraduate research cycles and official application information |
 | DOE SULI | Public official program and eligibility pages | Dated research internship cycles with eligibility requirements |
 | LinkedIn, Handshake, private communities and paid search | Authorized access or credentials required | Outside the MVP |
@@ -27,10 +27,16 @@ Class of 2029 screening uses explicit language and preserves eligibility excerpt
 
 Keep private application notes, candidate details, and credentials outside this public repository. A separate web dashboard, application tracking, notifications, paid integrations, and broad search are later-phase features.
 
+## Bay Area startup focus
+
+The README shows job listings that name a Bay Area location and come from startups with a reported team size of 50 or fewer. The research and early-career program feed is tracked separately. **Small Bay Area startups to watch** links to accelerator profiles for employers worth watching. Directory hiring signals can cover roles at any seniority. Open internship listings appear in **Bay Area startup openings**.
+
+The team-size cap is configured by **bay_area_max_team_size**. Directory headcounts can lag current staffing. The structured archive retains prior listings that fall outside the current focus.
+
 ## Add sources in the browser
 
 1. In **Code**, open [config/sources.json](config/sources.json) and click the pencil icon.
-2. Add an entry to **boards** with **kind** (greenhouse, lever, or ashby), the organization’s public board **slug**, and its display name as **company**. For https://jobs.ashbyhq.com/example, the slug is **example**. Use the same company name when adding multiple boards for the same employer.
+2. Add an entry to **boards** with **kind** (greenhouse, lever, or ashby), the organization’s public board **slug**, and its display name as **company**. For https://jobs.ashbyhq.com/example, the slug is **example**. Include a sourced team **size**, company **location**, and **profile** URL. Use the same company name when adding multiple boards for the same employer.
 3. To add or replace a YC cohort, update **directories** with a published batch JSON URL using the same schema. Keep the source list small to preserve the runtime budget.
 4. Click **Commit changes**, open a pull request, and merge after it passes. Run a manual scan to confirm the new source appears in the logs.
 

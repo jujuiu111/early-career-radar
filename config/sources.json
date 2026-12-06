@@ -1,30 +1,95 @@
 {
   "graduation_year": 2029,
   "boards": [
-    {"kind": "greenhouse", "slug": "databricks", "company": "Databricks"},
-    {"kind": "greenhouse", "slug": "figma", "company": "Figma"},
-    {"kind": "greenhouse", "slug": "scaleai", "company": "Scale AI"},
-    {"kind": "lever", "slug": "zoox", "company": "Zoox"},
-    {"kind": "ashby", "slug": "ramp", "company": "Ramp"},
-    {"kind": "ashby", "slug": "perplexity", "company": "Perplexity"}
+    {
+      "kind": "ashby",
+      "slug": "cosmic-robotics",
+      "company": "Cosmic Robotics",
+      "size": 8,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/cosmic-robotics"
+    },
+    {
+      "kind": "ashby",
+      "slug": "polymath",
+      "company": "Polymath",
+      "size": 6,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/polymath"
+    },
+    {
+      "kind": "ashby",
+      "slug": "flai",
+      "company": "Flai",
+      "size": 10,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/flai"
+    },
+    {
+      "kind": "ashby",
+      "slug": "idler",
+      "company": "idler",
+      "size": 12,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/idler"
+    },
+    {
+      "kind": "ashby",
+      "slug": "avent-industrial-inc",
+      "company": "Avent",
+      "size": 5,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/avent"
+    },
+    {
+      "kind": "ashby",
+      "slug": "eloquentai",
+      "company": "Eloquent AI",
+      "size": 12,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/eloquent-ai"
+    },
+    {
+      "kind": "ashby",
+      "slug": "lapel",
+      "company": "Lapel",
+      "size": 14,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/lapel"
+    },
+    {
+      "kind": "ashby",
+      "slug": "uplane",
+      "company": "Uplane",
+      "size": 26,
+      "location": "San Francisco, CA, USA",
+      "profile": "https://www.ycombinator.com/companies/uplane"
+    }
   ],
   "directories": [
     "https://yc-oss.github.io/api/batches/fall-2026.json",
-    "https://yc-oss.github.io/api/batches/summer-2026.json"
+    "https://yc-oss.github.io/api/batches/summer-2026.json",
+    "https://yc-oss.github.io/api/batches/winter-2026.json",
+    "https://yc-oss.github.io/api/batches/summer-2025.json",
+    "https://yc-oss.github.io/api/batches/spring-2025.json",
+    "https://yc-oss.github.io/api/batches/fall-2025.json"
   ],
   "programs": [
     {
-      "kind": "urap", "company": "UC Berkeley",
+      "kind": "urap",
+      "company": "UC Berkeley",
       "title": "Undergraduate Research Apprentice Program",
       "location": "Berkeley, CA",
       "url": "https://research.berkeley.edu/urap/"
     },
     {
-      "kind": "suli", "company": "U.S. Department of Energy",
+      "kind": "suli",
+      "company": "U.S. Department of Energy",
       "title": "Science Undergraduate Laboratory Internships",
       "location": "U.S. national laboratories",
       "url": "https://science.osti.gov/wdts/suli",
       "eligibility_url": "https://science.osti.gov/wdts/suli/Eligibility"
     }
-  ]
+  ],
+  "bay_area_max_team_size": 50
 }

@@ -234,4 +234,4 @@ def directory_snapshot(url, conditional):
         "description": entry.get("one_liner"), "location": entry.get("all_locations"),
         "hiring_signal": entry.get("isHiring"),
     } for entry in json.loads(body)
-        if entry.get("website", "").startswith("https://") and entry.get("status") == "Active"], headers
+        if (entry.get("website") or "").startswith("https://") and entry.get("status") == "Active"], headers

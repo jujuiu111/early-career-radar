@@ -116,3 +116,28 @@ class ScanTests(unittest.TestCase):
     def test_ats_link_discovery(self):
         self.assertEqual(linked_board("https://jobs.ashbyhq.com/example/123", "Example")["slug"], "example")
         self.assertIsNone(linked_board("https://jobs.ashbyhq.com.example.org/example", "Example"))
+
+
+class BayAreaFocusTests(unittest.TestCase):
+    def test_filters_existing_big_company_and_nonlocal_jobs_but_keeps_research(self):
+        config = {"bay_area_max_team_size": 50, "boards": [
+            {"kind": "ashby", "slug": "small", "size": 12, "location": "San Francisco, CA"},
+            {"kind": "lever", "slug": "big", "size": 90, "location": "Oakland, CA"},
+        ]}
+        cases = [
+            ("ashby:small", "local", "San Mateo, CA", "Jobs"),
+            ("ashby:small", "other-city", "New York, NY", "Jobs"),
+            ("lever:big", "big", "Oakland, CA", "Jobs"),
+            ("program:suli", "research", "U.S. national laboratories", "Research"),
+        ]
+        state = {"records": {}, "sources": {}}
+        for source, identity, location, category in cases:
+            row = prepare(posting(external_id=identity, url=f"https://example.org/{identity}",
+                                  location=location, category=category, company=identity),
+                          2029, NOW.date())
+            merge(state["records"], row, source, NOW.isoformat(), {identity})
+            info = state["sources"].setdefault(source, {"success": NOW.isoformat(), "active": []})
+            info["active"].append(identity)
+        active, _ = current_records(state, NOW, config)
+        self.assertEqual({row["external_id"] for _, row in active}, {"local", "research"})
+        self.assertEqual(len(state["records"]), 4)
