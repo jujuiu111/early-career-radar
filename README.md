@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-06 02:58 PM PST**
+Last scan with a successful source: **2026-12-06 03:56 PM PST**
 
-**2** active opportunities · **722** startups in scope · **23** sources attempted · **36** repeat observations merged
+**2** active opportunities · **722** startups in scope · **23** sources attempted · **38** repeat observations merged
 
 ## New in the latest scan
 
@@ -40,6 +40,7 @@ No matching opportunities.
 
 Company profiles and directory-reported team sizes. Check the company’s careers page for current openings.
 
+- [Avent](https://www.ycombinator.com/companies/avent) · Summer 2025 · 5 team size · AI agents for industrial commerce
 - [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai) · Spring 2025 · 12 team size · AI Operators for financial services, from the front office to the…
 - [Polymath](https://www.ycombinator.com/companies/polymath) · Winter 2026 · 6 team size · Simulation environments for training &amp; evaluating autonomous agents
 - [SF Tensor](https://www.ycombinator.com/companies/sf-tensor) · Fall 2025 · 6 team size · Infrastructure for AI labs to focus on research.
@@ -56,7 +57,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Asimov](https://www.ycombinator.com/companies/asimov) · Winter 2026 · 3 team size · Real-world human movement data for humanoid robots
 - [Atlia](https://www.ycombinator.com/companies/atlia) · Summer 2026 · 2 team size · The AI-native property management company for short-term rentals
 - [Autosana](https://www.ycombinator.com/companies/autosana) · Summer 2025 · 5 team size · AI agents for E2E testing across mobile &amp; web
-- [Avent](https://www.ycombinator.com/companies/avent) · Summer 2025 · 5 team size · AI agents for industrial commerce
 - [Besimple AI](https://www.ycombinator.com/companies/besimple-ai) · Spring 2025 · 8 team size · Voice data for AI
 - [Blue](https://www.ycombinator.com/companies/blue) · Summer 2025 · 7 team size · AI rebuilt coding. We’re rebuilding the phone
 - [Bluejay](https://www.ycombinator.com/companies/bluejay) · Spring 2025 · 10 team size · Test, monitor, and improve your voice and chat AI agents
