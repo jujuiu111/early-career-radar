@@ -16,6 +16,10 @@ The workflow uses GitHub’s built-in token with contents write permission for t
 | Source | Access | MVP coverage |
 | --- | --- | --- |
 | Greenhouse, Lever, Ashby | Public employer job-board APIs | Verified seed boards and compatible ATS boards linked from small Bay Area startup sites |
+| YC Work at a Startup | Public Bay Area and company job pages | Published internships, school-year requirements, and source links. Company pages rotate each scan |
+| 500 Global | Public portfolio job board | Published listings with a Bay Area location and an in-scope company match |
+| Simplify / Pitt CSC, SpeedyApply, Vansh | Public GitHub internship lists | Current entries and application links, matched to in-scope companies |
+| Hacker News Who is Hiring | Public Algolia search API | Explicit internship roles in top-level posts in the most recent hiring thread |
 | YC OSS | Published community directory API | YC cohorts polled hourly. Discovery rotates through Bay Area companies within the configured team size limit |
 | Berkeley URAP | Public official program page | Dated undergraduate research cycles and official application information |
 | DOE SULI | Public official program and eligibility pages | Dated research internship cycles with eligibility requirements |
@@ -29,9 +33,11 @@ Keep private application notes, candidate details, and credentials outside this 
 
 ## Bay Area startup focus
 
-The README shows job listings that name a Bay Area location and come from startups with a reported team size of 50 or fewer. The research and early-career program feed is tracked separately. **Small Bay Area startups to watch** links to accelerator profiles for employers worth watching. Directory hiring signals can cover roles at any seniority. Open internship listings appear in **Bay Area startup openings**.
+The README shows job listings that name a Bay Area location and come from startups with a reported team size of 50 or fewer. The research and early-career program feed is tracked separately. **Small Bay Area startups to watch** links to accelerator profiles for employers worth watching. Directory hiring signals can cover roles at any seniority. Open internship listings appear in **Bay Area startup openings**. A second table covers a small set of sourced local startups whose team size is unverified. Community listings are linked to their source. When the employer posts the same opening, the employer link takes priority.
 
 The team-size cap is configured by **bay_area_max_team_size**. Directory headcounts can lag current staffing. The structured archive retains prior listings that fall outside the current focus.
+
+The Simplify adapter reads the public Simplify/Pitt CSC GitHub list. Berkeley SkyDeck’s job board currently requires a separate client-side integration, and other job platforms need an accessible public feed or authorized API.
 
 ## Add sources in the browser
 

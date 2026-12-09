@@ -48,9 +48,17 @@ def canonical_url(url):
     parsed = urlsplit(url)
     if parsed.scheme != "https" or not parsed.hostname or parsed.username:
         raise ValueError("expected HTTPS application link")
+    host = parsed.netloc.lower()
+    path = parsed.path.rstrip("/") or "/"
+    if host in {"jobs.ashbyhq.com", "jobs.lever.co"}:
+        path = path.removesuffix("/application").removesuffix("/apply")
+        parts = path.split("/")
+        if len(parts) == 3:
+            path = f"/{parts[1].lower()}/{parts[2]}"
     query = [(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True)
-             if not key.lower().startswith("utm_") and key.lower() not in TRACKING]
-    return urlunsplit(("https", parsed.netloc.lower(), parsed.path.rstrip("/") or "/", urlencode(sorted(query)), ""))
+             if not key.lower().startswith("utm_") and key.lower() not in TRACKING
+             and not (host == "jobs.ashbyhq.com" and key.lower() == "embed")]
+    return urlunsplit(("https", host, path, urlencode(sorted(query)), ""))
 
 
 def normalized(value):
@@ -59,6 +67,24 @@ def normalized(value):
 
 def title_key(title):
     return " ".join(re.sub(r"\binternship\b", "intern", normalized(title)).split())
+
+
+def location_key(location):
+    value = re.sub(r"\b(?:ca|california|us|usa|hybrid|onsite|on site)\b", "", normalized(location))
+    value = " ".join(value.split())
+    return "san francisco" if value in {"sf", "san francisco bay area"} else value
+
+
+def listing_title_key(row):
+    title = title_key(row["title"])
+    city = location_key(row["location"])
+    return title.removesuffix(f" {city}") if city else title
+
+
+def unordered_title(title):
+    title = re.sub(r"\b(?:fall|winter|spring|summer) 20\d{2}\b", "", title)
+    title = re.sub(r"\bengineering\b", "engineer", title)
+    return sorted(title.split())
 
 
 def eligibility(text, year):
@@ -155,12 +181,16 @@ def merge(records, row, source, timestamp, current_ids):
                 continue
             if normalized(row["company"]) != normalized(revision["company"]):
                 continue
-            left, right = normalized(row["location"]), normalized(revision["location"])
+            left, right = location_key(row["location"]), location_key(revision["location"])
             if left and right and left != right:
                 continue
             same_content = row["content_hash"] and row["content_hash"] == revision["content_hash"]
-            left_title, right_title = title_key(row["title"]), title_key(revision["title"])
-            if left_title == right_title or (
+            left_title, right_title = listing_title_key(row), listing_title_key(revision)
+            same_platform_title = (
+                revision["source"] != source and not (row["official"] and revision["official"])
+                and unordered_title(left_title) == unordered_title(right_title)
+            )
+            if left_title == right_title or same_platform_title or (
                 same_content and SequenceMatcher(None, left_title, right_title).ratio() >= 0.85
             ):
                 candidates.append((2 if same_content else 1, key))

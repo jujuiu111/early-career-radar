@@ -64,6 +64,27 @@
       "size": 26,
       "location": "San Francisco, CA, USA",
       "profile": "https://www.ycombinator.com/companies/uplane"
+    },
+    {
+      "kind": "ashby",
+      "slug": "netic",
+      "company": "Netic",
+      "location": "San Francisco",
+      "startup_profile": "https://www.netic.ai/company"
+    },
+    {
+      "kind": "ashby",
+      "slug": "standinsurance",
+      "company": "Stand Insurance",
+      "location": "San Francisco",
+      "startup_profile": "https://www.standinsurance.com/careers/"
+    },
+    {
+      "kind": "ashby",
+      "slug": "parspec",
+      "company": "Parspec",
+      "location": "San Mateo",
+      "startup_profile": "https://www.parspec.io/about-us"
     }
   ],
   "directories": [
@@ -91,5 +112,35 @@
       "eligibility_url": "https://science.osti.gov/wdts/suli/Eligibility"
     }
   ],
-  "bay_area_max_team_size": 50
+  "bay_area_max_team_size": 50,
+  "yc_job_pages_per_scan": 8,
+  "listing_feeds": {
+    "yc:bay-area": {
+      "kind": "yc",
+      "url": "https://www.ycombinator.com/jobs/location/san-francisco-bay-area"
+    },
+    "simplify:internships": {
+      "kind": "simplify",
+      "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md",
+      "source": "https://github.com/SimplifyJobs/Summer2027-Internships"
+    },
+    "speedyapply:internships": {
+      "kind": "speedyapply",
+      "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
+      "source": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+    },
+    "hn:hiring": {
+      "kind": "hn"
+    },
+    "vansh:internships": {
+      "kind": "vansh",
+      "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
+      "source": "https://github.com/vanshb03/Summer2027-Internships"
+    },
+    "500global:jobs": {
+      "kind": "500global",
+      "url": "https://jobs.500.co/jobs",
+      "source": "https://jobs.500.co/jobs"
+    }
+  }
 }

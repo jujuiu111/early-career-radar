@@ -121,8 +121,8 @@ class ScanTests(unittest.TestCase):
 class BayAreaFocusTests(unittest.TestCase):
     def test_filters_existing_big_company_and_nonlocal_jobs_but_keeps_research(self):
         config = {"bay_area_max_team_size": 50, "boards": [
-            {"kind": "ashby", "slug": "small", "size": 12, "location": "San Francisco, CA"},
-            {"kind": "lever", "slug": "big", "size": 90, "location": "Oakland, CA"},
+            {"kind": "ashby", "slug": "small", "company": "Small", "size": 12, "location": "San Francisco, CA"},
+            {"kind": "lever", "slug": "big", "company": "Big", "size": 90, "location": "Oakland, CA"},
         ]}
         cases = [
             ("ashby:small", "local", "San Mateo, CA", "Jobs"),
@@ -141,3 +141,59 @@ class BayAreaFocusTests(unittest.TestCase):
         active, _ = current_records(state, NOW, config)
         self.assertEqual({row["external_id"] for _, row in active}, {"local", "research"})
         self.assertEqual(len(state["records"]), 4)
+
+
+class ListingFeedTests(unittest.TestCase):
+    def test_simplify_and_github_open_rows(self):
+        from radar.listing_feeds import simplify_listings, speedyapply_listings, vansh_listings
+
+        link = '<a href="https://jobs.ashbyhq.com/Small/123/application?embed=true">Apply</a>'
+        html = (
+            f"<tr><td>Small</td><td>AI Intern</td><td>San Francisco</td><td>{link}</td><td>1d</td></tr>"
+            "<tr><td>↳</td><td>Data Intern</td><td>Oakland</td><td>🔒</td><td>2d</td></tr>"
+        )
+        rows = simplify_listings(html, "https://github.com/example/feed")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["url"], "https://jobs.ashbyhq.com/small/123")
+        speedy = f"| Small | AI Intern | San Francisco | $ | {link} | 1d |"
+        self.assertEqual(len(speedyapply_listings(speedy, rows[0]["listing_source"])), 1)
+        vansh = f"| Small | AI Intern | San Francisco | {link} | Dec 05 |"
+        self.assertEqual(len(vansh_listings(vansh, rows[0]["listing_source"], NOW.date())), 1)
+
+    def test_yc_listing_merges_with_employer_and_preserves_school_year(self):
+        import html
+        from radar.listing_feeds import yc_listings
+
+        job = {"id": 42, "type": "Internship", "title": "Data Science Intern - San Francisco",
+               "location": "San Francisco, CA, US", "companyName": "Example",
+               "url": "/companies/example/jobs/42", "minSchoolYear": "Senior and above"}
+        payload = {"component": "WaasShowJobsPage", "props": {"jobPostings": [job]}}
+        accelerator = yc_listings(f'<div data-page="{html.escape(json.dumps(payload))}">', "YC")[0]
+        official = prepare(posting(location="San Francisco"), 2029, NOW.date())
+        via_accelerator = prepare(accelerator, 2029, NOW.date())
+        records = {}
+        key = merge(records, official, "employer", NOW.isoformat(), {official["external_id"]})
+        self.assertEqual(key, merge(records, via_accelerator, "accelerator", NOW.isoformat(), {"yc:42"}))
+        sources = {
+            "employer": {"success": NOW.isoformat(), "active": [official["external_id"]]},
+            "accelerator": {"success": NOW.isoformat(), "active": ["yc:42"]},
+        }
+        active, _ = current_records({"records": records, "sources": sources}, NOW)
+        self.assertEqual(active[0][1]["url"], official["url"])
+        self.assertIn("Senior and above", active[0][1]["evidence"])
+        sources["employer"]["active"] = []
+        self.assertFalse(current_records({"records": records, "sources": sources}, NOW)[0])
+
+    def test_portfolio_job_board_listing(self):
+        from radar.listing_feeds import global500_listings
+
+        board = (
+            "<h1>Jobs at 500 Global companies</h1>"
+            '<h3>Data Engineering Intern</h3><p><a href="https://example.org">Example</a></p>'
+            '<div><svg class="lucide-map-pin"></svg>Oakland, CA</div>'
+            '<details>Open to undergraduates.</details>'
+            '<a href="https://example.org/jobs/1" aria-label="Apply for Data Engineering Intern">Apply</a>'
+        )
+        [row] = global500_listings(board, "https://jobs.500.co/jobs")
+        self.assertEqual(row["location"], "Oakland, CA")
+        self.assertEqual(row["description"], "Open to undergraduates.")
