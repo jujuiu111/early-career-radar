@@ -10,7 +10,8 @@ import signal
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
-from radar.opportunities import merge, prepare
+from radar.listing_feeds import YC, listing_snapshot
+from radar.opportunities import merge, normalized, prepare
 from radar.sources import board_id, board_snapshot, directory_snapshot, discover_board, program_snapshot
 
 
@@ -49,9 +50,44 @@ def focused_boards(config, state):
     local_keys = {company.get("board") for company in companies if is_local_startup(company, max_size)}
     return (
         {key: board for key, board in configured.items()
-         if is_local_startup(profiles.get(board.get("profile"), board), max_size)},
+         if is_local_startup(profiles.get(board.get("profile"), board), max_size)
+         or (board.get("size") is None and board.get("startup_profile")
+             and BAY_AREA.search(board.get("location") or ""))},
         {key: board for key, board in discovered.items() if key in local_keys},
     )
+
+
+def local_company_names(config, state):
+    limit = config.get("bay_area_max_team_size")
+    if limit is None:
+        return None
+    configured, discovered = focused_boards(config, state)
+    companies = state.get("companies", {}).values()
+    return (
+        {normalized(company["company"]) for company in companies if is_local_startup(company, limit)}
+        | {normalized(board["company"]) for board in (*configured.values(), *discovered.values())}
+    )
+
+
+def listing_feeds(config, companies, health):
+    feeds = dict(config.get("listing_feeds", {}))
+    limit = config.get("bay_area_max_team_size")
+    pages = {}
+    seeded_profiles = {board.get("profile") for board in config["boards"]}
+    if limit is not None:
+        for company in companies.values():
+            profile = company["source"]
+            match = re.fullmatch(r"https://www\.ycombinator\.com/companies/([a-z0-9-]+)", profile)
+            if match and is_local_startup(company, limit) and (
+                company.get("hiring_signal") or profile in seeded_profiles
+            ):
+                pages[f"yc:company:{match[1]}"] = f"{YC}/companies/{match[1]}/jobs"
+    order = sorted(pages, key=lambda key: (
+        health.get(key, {}).get("attempt", ""), pages[key].removesuffix("/jobs") not in seeded_profiles, key,
+    ))
+    for key in order[:config.get("yc_job_pages_per_scan", 0)]:
+        feeds[key] = {"kind": "yc", "url": pages[key]}
+    return feeds
 
 
 def scan(state, config, now):
@@ -111,6 +147,7 @@ def scan(state, config, now):
     def program_rows(program):
         return [prepare(program_snapshot(program, today), config["graduation_year"], today)], {}
 
+    feeds = listing_feeds(config, companies, health)
     with ThreadPoolExecutor(max_workers=12) as executor:
         futures = {
             key: submit(executor, key, board_rows, board, health.get(key, {}).get("headers"))
@@ -122,6 +159,10 @@ def scan(state, config, now):
         directories = {
             url: submit(executor, url, directory_snapshot, url, health.get(url, {}).get("headers"))
             for url in config["directories"]
+        }
+        feed_futures = {
+            key: submit(executor, key, listing_snapshot, feed, None, now)
+            for key, feed in feeds.items()
         }
         # Only revisit a startup after the remaining companies have had a turn.
         candidates = sorted(companies.items(), key=lambda item: (
@@ -146,6 +187,19 @@ def scan(state, config, now):
                 for company in entries:
                     website = company["website"]
                     companies.setdefault(website, {}).update(company)
+        local_names = local_company_names(config, state)
+        for key, future in feed_futures.items():
+            ok, rows = result(key, future)
+            if ok and rows is not None:
+                collect(key, [
+                    prepared for row in rows
+                    if (local_names is None or (normalized(row["company"]) in local_names
+                                                and BAY_AREA.search(row["location"])))
+                    and (prepared := prepare(
+                        {**row, "external_id": f"{key}:{row['external_id']}"} if key.startswith("yc:") else row,
+                        config["graduation_year"], today,
+                    ))
+                ])
         for url, future in checked.items():
             company = companies[url]
             company["checked"] = stamp
@@ -175,15 +229,21 @@ def scan(state, config, now):
     print(json.dumps({
         "new_records": len(new_ids), "newly_displayed": len(latest),
         "active": len(active), "upcoming": len(upcoming), "duplicates": duplicate_count,
-        "sources_ok": successes, "sources_attempted": len(futures) + len(directories),
+        "sources_ok": successes, "sources_attempted": len(futures) + len(directories) + len(feed_futures),
     }))
 
 
 def current_records(state, now, config=None):
     local_sources = None
+    local_names = None
     if config and config.get("bay_area_max_team_size") is not None:
         configured, discovered = focused_boards(config, state)
         local_sources = configured.keys() | discovered.keys()
+        local_names = local_company_names(config, state)
+    unverified_sizes = {
+        normalized(board["company"]): board["startup_profile"] for board in (config or {}).get("boards", [])
+        if board.get("size") is None and board.get("startup_profile")
+    }
     health = state["sources"]
     active_ids = {source: set(info.get("active", [])) for source, info in health.items()}
     fresh = {
@@ -199,14 +259,33 @@ def current_records(state, now, config=None):
             and row.get("deadline", today) >= today
             and row["status"] != "closed"
             and (local_sources is None or row["category"] != "Jobs"
-                 or (row["source"] in local_sources and BAY_AREA.search(row["location"])))
+                 or (BAY_AREA.search(row["location"]) and (row["source"] in local_sources
+                     or (row.get("listing_source") and normalized(row["company"]) in local_names))))
         ]
         if not aliases:
+            continue
+        # A fresh employer snapshot takes precedence over a tracker that still lists a removed role.
+        if not any(item["official"] for item in aliases) and any(
+            item["official"] and item["source"] in fresh
+            and item["external_id"] not in active_ids[item["source"]]
+            for item in record["aliases"].values()
+        ):
             continue
         row = max(aliases, key=lambda item: (item["official"], item["eligibility"] == "Ineligible", item["score"]))
         if row["eligibility"] == "Ineligible":
             continue
-        (upcoming if row["status"] == "upcoming" else active).append((key, row))
+        school_years = sorted({item["school_year_requirement"] for item in aliases
+                               if item.get("school_year_requirement")})
+        if school_years:
+            note = f"YC minimum school year: {', '.join(school_years)}"
+            row = {**row, "evidence": " · ".join(filter(None, [row.get("evidence"), note]))}
+        sources = {item["listing_source"]: item["source_label"] for item in aliases
+                   if item.get("listing_source")}
+        if row["official"] and row["category"] == "Jobs":
+            sources = {row["url"]: "Employer ATS", **sources}
+        (upcoming if row["status"] == "upcoming" else active).append((key, {
+            **row, "listing_links": sources, "unverified_size_profile": unverified_sizes.get(normalized(row["company"])),
+        }))
     order = lambda pair: (-pair[1]["score"], pair[1]["company"], pair[0])
     return sorted(active, key=order), sorted(upcoming, key=order)
 
@@ -220,16 +299,23 @@ def table(rows):
     if not rows:
         return "No matching opportunities."
     lines = [
-        "| Organization | Opportunity | Location | Eligibility | Score | Deadline |",
-        "| --- | --- | --- | --- | ---: | --- |",
+        "| Organization | Opportunity | Location | Eligibility | Source | Score | Deadline |",
+        "| --- | --- | --- | --- | --- | ---: | --- |",
     ]
     for row in rows:
         url = quote(row["url"], safe=":/?&=%+#@;,")
         evidence = f" — {cell(row['evidence'])}" if row["evidence"] else ""
+        sources = ", ".join(
+            f"[{cell(label)}]({quote(link, safe=':/?&=%+#@;,')})"
+            for link, label in row["listing_links"].items()
+        )
+        company = cell(row["company"])
+        if profile := row.get("unverified_size_profile"):
+            company = f"[{company}]({quote(profile, safe=':/-')})"
         lines.append(
-            f"| {cell(row['company'])} | [{cell(row['title'])}]({url}) | "
+            f"| {company} | [{cell(row['title'])}]({url}) | "
             f"{cell(row['location'])} | {row['eligibility']}{evidence} | "
-            f"{row['score']} | {row.get('deadline', '—')} |"
+            f"{sources or '—'} | {row['score']} | {row.get('deadline', '—')} |"
         )
     return "\n".join(lines)
 
@@ -251,10 +337,17 @@ def render(state, now, config=None):
         f"**{len(active)}** active opportunities · **{len(companies)}** startups in scope · "
         f"**{len(state['sources'])}** sources attempted · **{state['duplicates']}** repeat observations merged",
     ]
+    if (config or {}).get("listing_feeds"):
+        sections.append("The Source column links to the employer or the listing feed. Openings shown only by "
+                        "a community tracker or hiring post should be confirmed before applying.")
     for heading, entries in [
         ("New in the latest scan", [row for key, row in active if key in latest]),
         ("Bay Area startup openings" if max_size is not None else "Highest-ranked active opportunities",
-         [row for row in rows if row["category"] == "Jobs"] if max_size is not None else rows),
+         [row for row in rows if row["category"] == "Jobs" and not row["unverified_size_profile"]]
+         if max_size is not None else rows),
+        ("More Bay Area startup openings — team size unverified", [
+            row for row in rows if row["category"] == "Jobs" and row["unverified_size_profile"]
+        ]),
         ("Undergraduate research and early-career programs", [
             row for row in rows if row["category"] != "Jobs" or re.search(r"research|fellow|apprentice", row["title"], re.I)
         ]),
