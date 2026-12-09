@@ -3350,7 +3350,7 @@
     },
     "https://hillstar.ai": {
       "batch": "Fall 2026",
-      "checked": "2026-12-07T22:18:31.019471+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "HillStar",
       "description": "HillStar helps utilities buy power.",
       "hiring_signal": true,
@@ -3473,7 +3473,7 @@
     "https://hyperspell.com": {
       "batch": "Fall 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Hyperspell",
       "description": "Your Company Brain",
       "hiring_signal": true,
@@ -3499,7 +3499,7 @@
     "https://imprezia.ai": {
       "batch": "Summer 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Imprezia",
       "description": "The World's First AI Ad Network.",
       "hiring_signal": true,
@@ -3632,7 +3632,7 @@
     },
     "https://item.app": {
       "batch": "Fall 2025",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "item",
       "description": "The AI-Native CRM that works for you",
       "hiring_signal": true,
@@ -3645,7 +3645,7 @@
     "https://janeen.care": {
       "batch": "Winter 2026",
       "check_error": "HTTPError",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Janeen",
       "description": "Prior auths and benefits investigation for infusion clinics ",
       "hiring_signal": true,
@@ -3669,7 +3669,7 @@
     "https://jarmin.ai/": {
       "batch": "Fall 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Jarmin",
       "description": "AI Employees for human-level roles",
       "hiring_signal": true,
@@ -3759,7 +3759,7 @@
     "https://kaizenautomation.com": {
       "batch": "Spring 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Kaizen",
       "description": "Automate anything on the web.",
       "hiring_signal": true,
@@ -3771,7 +3771,7 @@
     },
     "https://kalpalabs.ai/": {
       "batch": "Fall 2025",
-      "checked": "2026-12-08T00:07:09.367088+00:00",
+      "checked": "2026-12-09T16:55:24.708114+00:00",
       "company": "Kalpa Labs",
       "description": "Scaling Generalist Speech models",
       "hiring_signal": true,
@@ -12135,9 +12135,9 @@
     "18a620bc68d04fb49068b2cafc4808d1",
     "324b29cbea49439eb37033660e4324b3"
   ],
-  "duplicates": 112,
-  "last_attempt": "2026-12-09T15:04:58.581615+00:00",
-  "last_success": "2026-12-09T15:04:58.581615+00:00",
+  "duplicates": 114,
+  "last_attempt": "2026-12-09T16:55:24.708114+00:00",
+  "last_success": "2026-12-09T16:55:24.708114+00:00",
   "latest": [],
   "records": {
     "0d20302975eb4d61be04cf7c82705d1c": {
@@ -13746,59 +13746,59 @@
   "sources": {
     "ashby:avent-industrial-inc": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b3f30e622cf715e5d61a6d5610908f739ce14d77782d61d3968b4c5b5e3ba5b5\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:cosmic-robotics": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b9d49aeb3b1184b326f881581fd919585028774f01543dfeb9fde8f542fe0b86\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:eloquentai": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:c2d2f9dd23ba1064c151546cc9dc8f08f03618ccd6238d723e95a5bf2131a5d1\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:flai": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:3fe098e0aff5511005ce4810c8e35545fd79450c8bebe8b1529b35f2850f7416\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:hypercubic": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:e8be6de2f58d389973903dee0cde2b1b4bf2f933f9569c0482d0261eee1302db\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:idler": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:0d8bf9b9bbe00edd4a8c9d0b520e80c6eba9c5e55350e6fb06f101a922d47676\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:lapel": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:e6db89696e56e260fcb12b5ea13181c68ff2ea2fe08c98ae2310b8b04b75c6eb\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:perplexity": {
       "active": [
@@ -13814,11 +13814,11 @@
     },
     "ashby:polymath": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:f450c8b32b1ec1ae1f0ec901bd11cdcb21d97232fb2651be3ebbe23d52463d03\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:ramp": {
       "active": [
@@ -13837,22 +13837,22 @@
     },
     "ashby:sf-tensor": {
       "active": [],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:43640f086161c1a3e48f21db65483acc8739856674b953f8b8ccedb45cf979d7\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "ashby:uplane": {
       "active": [
         "ashby:uplane:49df14a1-3321-4e82-b85f-d0ecc51ef982",
         "ashby:uplane:81f8563e-1159-4600-9167-99279b570e05"
       ],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:4975f053321f98c0d86ecf0397ed17286a7c423c6a7a2e203ec53aecf68fa8ea\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "greenhouse:databricks": {
       "active": [
@@ -13906,52 +13906,52 @@
       "success": "2026-12-06T04:55:44.462055+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2025.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-3e1db\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2026.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-6c30b\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "https://yc-oss.github.io/api/batches/spring-2025.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-3aa1e\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2025.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-4719b\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2026.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-60d10\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "https://yc-oss.github.io/api/batches/winter-2026.json": {
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {
         "If-Modified-Since": "Wed, 09 Dec 2026 08:40:14 GMT",
         "If-None-Match": "\"6b1913ee-5339c\""
       },
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "lever:zoox": {
       "active": [
@@ -13986,17 +13986,17 @@
       "active": [
         "suli:Summer 2027"
       ],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {},
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     },
     "program:urap": {
       "active": [
         "urap:Spring 2027"
       ],
-      "attempt": "2026-12-09T15:04:58.581615+00:00",
+      "attempt": "2026-12-09T16:55:24.708114+00:00",
       "headers": {},
-      "success": "2026-12-09T15:04:58.581615+00:00"
+      "success": "2026-12-09T16:55:24.708114+00:00"
     }
   }
 }
