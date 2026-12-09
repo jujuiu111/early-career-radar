@@ -6,15 +6,13 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-09 12:35 PM PST**
+Last scan with a successful source: **2026-12-09 02:26 PM PST**
 
-**3** active opportunities · **726** startups in scope · **24** sources attempted · **118** repeat observations merged
+**3** active opportunities · **726** startups in scope · **24** sources attempted · **120** repeat observations merged
 
 ## New in the latest scan
 
-| Organization | Opportunity | Location | Eligibility | Score | Deadline |
-| --- | --- | --- | --- | ---: | --- |
-| Hypercubic | [Founding Software Engineer (Backend) - Intern](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) | San Francisco | Eligibility unclear | 53 | — |
+No matching opportunities.
 
 ## Bay Area startup openings
 
