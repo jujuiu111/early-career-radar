@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-10 03:56 AM PST**
+Last scan with a successful source: **2026-12-10 09:54 PM PST**
 
-**3** active opportunities · **726** startups in scope · **24** sources attempted · **132** repeat observations merged
+**3** active opportunities · **726** startups in scope · **24** sources attempted · **134** repeat observations merged
 
 ## New in the latest scan
 
@@ -58,7 +58,7 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Allia Health](https://www.ycombinator.com/companies/allia-health) · Summer 2026 · 3 team size · AI-Native Medical Group for Mental Health
 - [Asimov](https://www.ycombinator.com/companies/asimov) · Winter 2026 · 3 team size · Real-world human movement data for humanoid robots
 - [Atlia](https://www.ycombinator.com/companies/atlia) · Summer 2026 · 2 team size · The AI-native property management company for short-term rentals
-- [Autosana](https://www.ycombinator.com/companies/autosana) · Summer 2025 · 5 team size · AI agents for E2E testing across mobile &amp; web
+- [Autosana](https://www.ycombinator.com/companies/autosana) · Summer 2025 · 6 team size · AI infra to ship mobile apps at scale
 - [Besimple AI](https://www.ycombinator.com/companies/besimple-ai) · Spring 2025 · 8 team size · Voice data for AI
 - [Blue](https://www.ycombinator.com/companies/blue) · Summer 2025 · 7 team size · AI rebuilt coding. We’re rebuilding the phone
 
