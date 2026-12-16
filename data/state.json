@@ -65,7 +65,7 @@
     },
     "https://10xscience.com": {
       "batch": "Winter 2026",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "10x Science",
       "description": "The AI-native platform for next-generation protein characterization.",
       "hiring_signal": true,
@@ -188,7 +188,7 @@
     },
     "https://aemon.ai/": {
       "batch": "Winter 2026",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "Aemon",
       "description": "The Forward-Deployed AI Research Engineer ",
       "hiring_signal": true,
@@ -223,7 +223,7 @@
     "https://agentmail.to": {
       "batch": "Summer 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "AgentMail",
       "description": "Email Inboxes for AI Agents",
       "hiring_signal": true,
@@ -338,7 +338,7 @@
       "batch": "Spring 2025",
       "company": "Alkali",
       "description": "The smarter way to estimate steel.",
-      "hiring_signal": false,
+      "hiring_signal": true,
       "industry": "B2B",
       "location": "Houston, TX, USA",
       "size": 2,
@@ -382,7 +382,7 @@
     "https://almond.bot/": {
       "batch": "Spring 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "Almond",
       "description": "America's robot factory",
       "hiring_signal": true,
@@ -449,7 +449,7 @@
     },
     "https://answerthis.io/": {
       "batch": "Fall 2025",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "AnswerThis",
       "description": "End-to-end workspace to accelerate scientific discovery",
       "hiring_signal": true,
@@ -461,7 +461,7 @@
     },
     "https://antigen.sh/": {
       "batch": "Fall 2025",
-      "checked": "2026-12-09T04:46:11.725983+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "Antigen",
       "description": "Continuous offensive security for the enterprise.",
       "hiring_signal": true,
@@ -926,7 +926,7 @@
       "batch": "Winter 2026",
       "company": "BeeSafe AI",
       "description": "Frontier AI Defenses for Social Engineering Attacks",
-      "hiring_signal": false,
+      "hiring_signal": true,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
       "size": 3,
@@ -992,7 +992,7 @@
     "https://biomes.co/": {
       "batch": "Fall 2026",
       "company": "Biomes",
-      "description": "Deploying AI & Monetizing Data",
+      "description": "Autonomous Data Vendor",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
@@ -1323,6 +1323,17 @@
       "size": 10,
       "source": "https://www.ycombinator.com/companies/casco",
       "website": "https://casco.com"
+    },
+    "https://casehelp.com/": {
+      "batch": "Winter 2026",
+      "company": "Wayco",
+      "description": "AI operator for medlegal cases",
+      "hiring_signal": true,
+      "industry": "B2B",
+      "location": "New York City, NY, USA",
+      "size": 4,
+      "source": "https://www.ycombinator.com/companies/wayco",
+      "website": "https://casehelp.com/"
     },
     "https://caseyinsure.com/": {
       "batch": "Fall 2025",
@@ -2467,7 +2478,7 @@
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
-      "size": 3,
+      "size": 6,
       "source": "https://www.ycombinator.com/companies/fabraix",
       "website": "https://fabraix.com"
     },
@@ -3027,7 +3038,7 @@
       "batch": "Fall 2026",
       "company": "Jinko",
       "description": "Travel Search & Booking Infrastructure for AI agents",
-      "hiring_signal": false,
+      "hiring_signal": true,
       "industry": "B2B",
       "location": "Paris, Île-de-France, France",
       "size": 6,
@@ -4317,7 +4328,7 @@
     "https://meetmirabelle.com": {
       "batch": "Winter 2026",
       "company": "Mirabelle",
-      "description": "Your own chef at home",
+      "description": "A little robot that cooks for the whole family.",
       "hiring_signal": false,
       "industry": "Consumer",
       "location": "Paris, Île-de-France, France",
@@ -5596,6 +5607,17 @@
       "source": "https://www.ycombinator.com/companies/peer",
       "website": "https://peer-freight.com"
     },
+    "https://peerfreight.ai": {
+      "batch": "Summer 2026",
+      "company": "Peer",
+      "description": "Your AI-native freight partner",
+      "hiring_signal": false,
+      "industry": "B2B",
+      "location": "San Francisco, CA, USA",
+      "size": 2,
+      "source": "https://www.ycombinator.com/companies/peer",
+      "website": "https://peerfreight.ai"
+    },
     "https://perceptronml.com": {
       "batch": "Summer 2026",
       "company": "Perceptron ML",
@@ -6266,7 +6288,7 @@
       "description": "Agent Platform for Life Sciences",
       "hiring_signal": false,
       "industry": "B2B",
-      "location": "New York City, NY, USA; Remote",
+      "location": "San Francisco, CA, USA; Remote",
       "size": 1,
       "source": "https://www.ycombinator.com/companies/rhizome-ai",
       "website": "https://rhizomeai.com/"
@@ -6661,7 +6683,7 @@
       "hiring_signal": true,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
-      "size": 6,
+      "size": 9,
       "source": "https://www.ycombinator.com/companies/sf-tensor",
       "website": "https://sf-tensor.com"
     },
@@ -6748,7 +6770,7 @@
       "check_error": "HTTPError",
       "checked": "2026-12-10T05:00:09.480657+00:00",
       "company": "Sim",
-      "description": "Build autonomous AI agents for enterprise systems",
+      "description": "Translate company workflows into background agents",
       "hiring_signal": true,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
@@ -7162,7 +7184,7 @@
       "batch": "Summer 2026",
       "company": "Synapse Semiconductor",
       "description": "New semiconductors that merge compute and vision",
-      "hiring_signal": false,
+      "hiring_signal": true,
       "industry": "Industrials",
       "location": "Durham, NC, USA",
       "size": 2,
@@ -7538,6 +7560,17 @@
       "size": 4,
       "source": "https://www.ycombinator.com/companies/traceroot",
       "website": "https://traceroot.ai"
+    },
+    "https://trident.security": {
+      "batch": "Summer 2026",
+      "company": "Trident",
+      "description": "Autonomous offensive security agents. The best defense is offense",
+      "hiring_signal": false,
+      "industry": "B2B",
+      "location": "San Francisco, CA, USA",
+      "size": 4,
+      "source": "https://www.ycombinator.com/companies/trident",
+      "website": "https://trident.security"
     },
     "https://tridentsecurity.io/": {
       "batch": "Summer 2026",
@@ -8369,7 +8402,7 @@
       "description": "We help video teams deliver better edits, faster.",
       "hiring_signal": false,
       "industry": "B2B",
-      "location": "San Francisco, CA, USA",
+      "location": "Seattle, WA, USA",
       "size": 4,
       "source": "https://www.ycombinator.com/companies/wideframe",
       "website": "https://wideframe.com"
@@ -8808,7 +8841,7 @@
       "description": "The AI-native property management company for short-term rentals",
       "hiring_signal": true,
       "industry": "Real Estate and Construction",
-      "location": "San Francisco, CA, USA",
+      "location": "San Diego, CA, USA",
       "size": 2,
       "source": "https://www.ycombinator.com/companies/atlia",
       "website": "https://www.atlia.com"
@@ -8873,7 +8906,7 @@
     "https://www.axiomat.com": {
       "batch": "Fall 2026",
       "company": "Axiomat",
-      "description": "The formal verification layer for enterprise AI",
+      "description": "AI that never hallucinates.",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
@@ -9030,7 +9063,7 @@
       "description": "Realtime AI for Sales Calls",
       "hiring_signal": false,
       "industry": "B2B",
-      "location": "San Francisco, CA, USA",
+      "location": "Amsterdam, NH, Netherlands",
       "size": 4,
       "source": "https://www.ycombinator.com/companies/caretta",
       "website": "https://www.caretta.so"
@@ -9129,7 +9162,7 @@
       "description": "Intelligent decisions for critical AI operations",
       "hiring_signal": false,
       "industry": "B2B",
-      "location": "San Francisco, CA, USA",
+      "location": "Princeton, NJ, USA",
       "size": 4,
       "source": "https://www.ycombinator.com/companies/conifer",
       "website": "https://www.conifer.build"
@@ -9887,6 +9920,17 @@
       "source": "https://www.ycombinator.com/companies/jeevy-fabrication",
       "website": "https://www.jeevyfabrication.com/"
     },
+    "https://www.jevonian.com/": {
+      "batch": "Summer 2025",
+      "company": "Jevonian",
+      "description": "AI deployment for regulated industries",
+      "hiring_signal": false,
+      "industry": "B2B",
+      "location": "New York City, NY, USA",
+      "size": 2,
+      "source": "https://www.ycombinator.com/companies/jevonian",
+      "website": "https://www.jevonian.com/"
+    },
     "https://www.joinspine.ai/": {
       "batch": "Fall 2026",
       "company": "Spine",
@@ -10110,7 +10154,7 @@
       "hiring_signal": true,
       "industry": "B2B",
       "location": "San Francisco, CA, USA; Remote",
-      "size": 3,
+      "size": 7,
       "source": "https://www.ycombinator.com/companies/legalos",
       "website": "https://www.legalos.ai"
     },
@@ -10973,7 +11017,7 @@
     "https://www.refresh.dev": {
       "batch": "Spring 2025",
       "company": "Refresh",
-      "description": "Training gyms for computer use and software engineering work",
+      "description": "RL Environments for computer use and software engineering work",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
@@ -11838,7 +11882,7 @@
     "https://www.velum-labs.com/": {
       "batch": "Winter 2026",
       "company": "Velum Labs",
-      "description": "The OS for data quality across any stack",
+      "description": "Ultra-fast AI inference in your own cloud.",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
@@ -12077,7 +12121,7 @@
     },
     "https://www.zarnaai.com/": {
       "batch": "Fall 2025",
-      "checked": "2026-12-09T02:28:09.015315+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "Zarna",
       "description": "AI Associates for Middle-Market Private Equity ",
       "hiring_signal": true,
@@ -12089,7 +12133,7 @@
     },
     "https://www.zatanna.ai/": {
       "batch": "Winter 2026",
-      "checked": "2026-12-09T02:28:09.015315+00:00",
+      "checked": "2026-12-16T15:25:19.649145+00:00",
       "company": "Zatanna",
       "description": "Building the infrastructure for AI to interact with software",
       "hiring_signal": true,
@@ -12194,9 +12238,9 @@
     "324b29cbea49439eb37033660e4324b3",
     "39faaac881984d88a37b668da6bdc88e"
   ],
-  "duplicates": 148,
-  "last_attempt": "2026-12-16T03:44:54.133520+00:00",
-  "last_success": "2026-12-16T03:44:54.133520+00:00",
+  "duplicates": 150,
+  "last_attempt": "2026-12-16T15:25:19.649145+00:00",
+  "last_success": "2026-12-16T15:25:19.649145+00:00",
   "latest": [],
   "records": {
     "0d20302975eb4d61be04cf7c82705d1c": {
@@ -13833,61 +13877,61 @@
   "sources": {
     "ashby:avent-industrial-inc": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b3f30e622cf715e5d61a6d5610908f739ce14d77782d61d3968b4c5b5e3ba5b5\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:cosmic-robotics": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:268033e3ab1946d66fa2ce5c693ad5bee43ca47bb6459ab6e2a01c089a617498\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:eloquentai": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:c2d2f9dd23ba1064c151546cc9dc8f08f03618ccd6238d723e95a5bf2131a5d1\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:flai": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:8f63afbccdd4503ccb0936b8f436c7f09c8827daff997ee472ed225e72864c85\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:hypercubic": {
       "active": [
         "ashby:hypercubic:3eccd189-8e95-4279-abf5-b790534fca2f"
       ],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:589f5afd950a3cd0f69820ff856aafb8510e6cf22b1878ade85b0adce9c88efa\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:idler": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:0d8bf9b9bbe00edd4a8c9d0b520e80c6eba9c5e55350e6fb06f101a922d47676\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:lapel": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:e6db89696e56e260fcb12b5ea13181c68ff2ea2fe08c98ae2310b8b04b75c6eb\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:perplexity": {
       "active": [
@@ -13903,11 +13947,11 @@
     },
     "ashby:polymath": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:f450c8b32b1ec1ae1f0ec901bd11cdcb21d97232fb2651be3ebbe23d52463d03\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:ramp": {
       "active": [
@@ -13926,22 +13970,22 @@
     },
     "ashby:sf-tensor": {
       "active": [],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:43640f086161c1a3e48f21db65483acc8739856674b953f8b8ccedb45cf979d7\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "ashby:uplane": {
       "active": [
         "ashby:uplane:49df14a1-3321-4e82-b85f-d0ecc51ef982",
         "ashby:uplane:81f8563e-1159-4600-9167-99279b570e05"
       ],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:4975f053321f98c0d86ecf0397ed17286a7c423c6a7a2e203ec53aecf68fa8ea\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "greenhouse:databricks": {
       "active": [
@@ -13995,52 +14039,52 @@
       "success": "2026-12-06T04:55:44.462055+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2025.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:42 GMT",
-        "If-None-Match": "\"6b1fd57e-3e595\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-3e596\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2026.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:43 GMT",
-        "If-None-Match": "\"6b1fd57f-6c144\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-6c127\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "https://yc-oss.github.io/api/batches/spring-2025.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:43 GMT",
-        "If-None-Match": "\"6b1fd57f-3aafc\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-3ac8b\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2025.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:43 GMT",
-        "If-None-Match": "\"6b1fd57f-474ff\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-47516\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2026.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:43 GMT",
-        "If-None-Match": "\"6b1fd57f-60f02\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-60ef2\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "https://yc-oss.github.io/api/batches/winter-2026.json": {
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 14 Dec 2026 11:39:42 GMT",
-        "If-None-Match": "\"6b1fd57e-535ea\""
+        "If-Modified-Since": "Wed, 16 Dec 2026 10:38:25 GMT",
+        "If-None-Match": "\"6b226a21-53794\""
       },
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "lever:zoox": {
       "active": [
@@ -14075,17 +14119,17 @@
       "active": [
         "suli:Summer 2027"
       ],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {},
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     },
     "program:urap": {
       "active": [
         "urap:Spring 2027"
       ],
-      "attempt": "2026-12-16T03:44:54.133520+00:00",
+      "attempt": "2026-12-16T15:25:19.649145+00:00",
       "headers": {},
-      "success": "2026-12-16T03:44:54.133520+00:00"
+      "success": "2026-12-16T15:25:19.649145+00:00"
     }
   }
 }

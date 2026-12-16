@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-15 07:44 PM PST**
+Last scan with a successful source: **2026-12-16 07:25 AM PST**
 
-**3** active opportunities · **731** startups in scope · **24** sources attempted · **148** repeat observations merged
+**3** active opportunities · **730** startups in scope · **24** sources attempted · **150** repeat observations merged
 
 ## New in the latest scan
 
@@ -45,7 +45,7 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai) · Spring 2025 · 12 team size · AI Operators for financial services, from the front office to the…
 - [Hypercubic](https://www.ycombinator.com/companies/hypercubic) · Fall 2025 · 7 team size · Agentic AI for Mainframe Operations and Modernization
 - [Polymath](https://www.ycombinator.com/companies/polymath) · Winter 2026 · 6 team size · Simulation environments for training &amp; evaluating autonomous agents
-- [SF Tensor](https://www.ycombinator.com/companies/sf-tensor) · Fall 2025 · 6 team size · Infrastructure for AI labs to focus on research.
+- [SF Tensor](https://www.ycombinator.com/companies/sf-tensor) · Fall 2025 · 9 team size · Infrastructure for AI labs to focus on research.
 - [Uplane](https://www.ycombinator.com/companies/uplane) · Fall 2025 · 26 team size · Replace marketing agencies with AI
 - [10x Science](https://www.ycombinator.com/companies/10x-science) · Winter 2026 · 5 team size · The AI-native platform for next-generation protein characterization.
 - [83 Sciences](https://www.ycombinator.com/companies/83-sciences) · Summer 2026 · 3 team size · AI-native materials discovery powered by unpublished experimental data
@@ -57,8 +57,8 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Alder](https://www.ycombinator.com/companies/alder) · Fall 2025 · 2 team size · AI employees for finance and accounting
 - [Allia Health](https://www.ycombinator.com/companies/allia-health) · Summer 2026 · 3 team size · AI-Native Medical Group for Mental Health
 - [Asimov](https://www.ycombinator.com/companies/asimov) · Winter 2026 · 3 team size · Real-world human movement data for humanoid robots
-- [Atlia](https://www.ycombinator.com/companies/atlia) · Summer 2026 · 2 team size · The AI-native property management company for short-term rentals
 - [Autosana](https://www.ycombinator.com/companies/autosana) · Summer 2025 · 6 team size · AI infra to ship mobile apps at scale
+- [BeeSafe AI](https://www.ycombinator.com/companies/beesafe-ai) · Winter 2026 · 3 team size · Frontier AI Defenses for Social Engineering Attacks
 - [Besimple AI](https://www.ycombinator.com/companies/besimple-ai) · Spring 2025 · 8 team size · Voice data for AI
 - [Blue](https://www.ycombinator.com/companies/blue) · Summer 2025 · 7 team size · AI rebuilt coding. We’re rebuilding the phone
 
