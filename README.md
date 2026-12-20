@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-19 04:59 PM PST**
+Last scan with a successful source: **2026-12-19 10:22 PM PST**
 
-**3** active opportunities · **733** startups in scope · **24** sources attempted · **182** repeat observations merged
+**3** active opportunities · **733** startups in scope · **24** sources attempted · **184** repeat observations merged
 
 ## New in the latest scan
 
@@ -43,6 +43,7 @@ Company profiles and directory-reported team sizes. Check the company’s career
 
 - [Avent](https://www.ycombinator.com/companies/avent) · Summer 2025 · 5 team size · AI agents for industrial commerce
 - [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai) · Spring 2025 · 12 team size · AI Operators for financial services, from the front office to the…
+- [GatherHQ](https://www.ycombinator.com/companies/gatherhq) · Fall 2026 · 9 team size · Applied AI for Enterprise GTM (3x founders, 3x exits)
 - [Hypercubic](https://www.ycombinator.com/companies/hypercubic) · Fall 2025 · 7 team size · Agentic AI for Mainframe Operations and Modernization
 - [Polymath](https://www.ycombinator.com/companies/polymath) · Winter 2026 · 6 team size · Simulation environments for training &amp; evaluating autonomous agents
 - [SF Tensor](https://www.ycombinator.com/companies/sf-tensor) · Fall 2025 · 9 team size · Infrastructure for AI labs to focus on research.
@@ -60,7 +61,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 - [Autosana](https://www.ycombinator.com/companies/autosana) · Summer 2025 · 6 team size · AI infra to ship mobile apps at scale
 - [BeeSafe AI](https://www.ycombinator.com/companies/beesafe-ai) · Winter 2026 · 3 team size · Frontier AI Defenses for Social Engineering Attacks
 - [Besimple AI](https://www.ycombinator.com/companies/besimple-ai) · Spring 2025 · 8 team size · Voice data for AI
-- [Blue](https://www.ycombinator.com/companies/blue) · Summer 2025 · 7 team size · AI rebuilt coding. We’re rebuilding the phone
 
 ## Source health
 
