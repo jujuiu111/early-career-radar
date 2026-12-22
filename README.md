@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-22 12:56 AM PST**
+Last scan with a successful source: **2026-12-22 08:48 AM PST**
 
-**3** active opportunities · **734** startups in scope · **25** sources attempted · **199** repeat observations merged
+**3** active opportunities · **734** startups in scope · **25** sources attempted · **201** repeat observations merged
 
 ## New in the latest scan
 
@@ -64,6 +64,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 
 ## Source health
 
-- `program:suli` · TimeoutError: The read operation timed out
+All attempted sources responded successfully.
 
 <!-- radar:end -->
