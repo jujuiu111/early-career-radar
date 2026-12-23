@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-22 06:23 PM PST**
+Last scan with a successful source: **2026-12-23 02:04 AM PST**
 
-**3** active opportunities · **734** startups in scope · **25** sources attempted · **205** repeat observations merged
+**3** active opportunities · **735** startups in scope · **25** sources attempted · **207** repeat observations merged
 
 ## New in the latest scan
 
@@ -35,7 +35,9 @@ No matching opportunities.
 
 ## Deadlines in the next 14 days
 
-No matching opportunities.
+| Organization | Opportunity | Location | Eligibility | Score | Deadline |
+| --- | --- | --- | --- | ---: | --- |
+| U.S. Department of Energy | [Science Undergraduate Laboratory Internships](https://science.osti.gov/wdts/suli) | U.S. national laboratories | Eligibility unclear — United States Citizen or Lawful Permanent Resident at the time of application. Proof of Status : Accepted applicants will be required to provide proof | 39 | 2027-01-06 |
 
 ## Small Bay Area startups to watch
 
