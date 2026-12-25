@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2026-12-24 10:03 PM PST**
+Last scan with a successful source: **2026-12-25 05:50 AM PST**
 
-**3** active opportunities · **735** startups in scope · **25** sources attempted · **221** repeat observations merged
+**3** active opportunities · **735** startups in scope · **25** sources attempted · **223** repeat observations merged
 
 ## New in the latest scan
 
