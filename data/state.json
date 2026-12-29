@@ -815,6 +815,17 @@
       "source": "https://www.ycombinator.com/companies/avoice",
       "website": "https://avoice.co/"
     },
+    "https://axelrod.com/": {
+      "batch": "Summer 2026",
+      "company": "Axelrod",
+      "description": "Luxury hotels that run themselves",
+      "hiring_signal": false,
+      "industry": "B2B",
+      "location": "San Francisco, CA, USA",
+      "size": 3,
+      "source": "https://www.ycombinator.com/companies/axelrod",
+      "website": "https://axelrod.com/"
+    },
     "https://axelrodlabs.com/": {
       "batch": "Summer 2026",
       "company": "Axelrod",
@@ -1377,7 +1388,8 @@
     },
     "https://catchbackcards.com": {
       "batch": "Winter 2026",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "check_error": "HTTPError",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "CatchBack Cards",
       "description": "The most thrilling way to create and rip digital collectible packs",
       "hiring_signal": true,
@@ -1444,7 +1456,7 @@
     },
     "https://chasi.ai/": {
       "batch": "Winter 2026",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Chasi",
       "description": "AI Revenue Engine for the Equipment Industry ",
       "hiring_signal": true,
@@ -1467,8 +1479,8 @@
     },
     "https://chestnutmortgage.com/": {
       "batch": "Spring 2025",
-      "check_error": "HTTPError",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "check_error": "TimeoutError",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Chestnut",
       "description": "The first AI mortgage lender",
       "hiring_signal": true,
@@ -1524,7 +1536,7 @@
     },
     "https://clickshealth.com/": {
       "batch": "Fall 2025",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Clicks Health",
       "description": "AI agents for your healthcare back-office operations.",
       "hiring_signal": true,
@@ -1541,7 +1553,7 @@
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA; Remote",
-      "size": 5,
+      "size": 6,
       "source": "https://www.ycombinator.com/companies/clidey",
       "website": "https://clidey.com"
     },
@@ -1581,7 +1593,7 @@
     "https://codefour.us/": {
       "batch": "Spring 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Code Four",
       "description": "Modernizing the police workflow.",
       "hiring_signal": true,
@@ -1772,7 +1784,7 @@
     "https://convictiontrade.ai": {
       "batch": "Summer 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-22T21:59:07.568149+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Conviction",
       "description": "Agentic Trading Desk in Your Pocket",
       "hiring_signal": true,
@@ -1807,7 +1819,7 @@
     "https://cotool.ai": {
       "batch": "Spring 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-23T02:23:47.620358+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Cotool",
       "description": "Security operations optimized for agents.",
       "hiring_signal": true,
@@ -1855,7 +1867,7 @@
     "https://cua.ai": {
       "batch": "Spring 2025",
       "check_error": "HTTPError",
-      "checked": "2026-12-23T02:23:47.620358+00:00",
+      "checked": "2026-12-29T11:00:29.011552+00:00",
       "company": "Cua",
       "description": "Give every agent a cloud desktop",
       "hiring_signal": true,
@@ -2503,11 +2515,11 @@
     "https://fabraix.com": {
       "batch": "Summer 2026",
       "company": "Fabraix",
-      "description": "The world's frontier hacker of AI agents.",
+      "description": "Offensive AI infra to continuously test, fix, and monitor software.",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
-      "size": 6,
+      "size": 8,
       "source": "https://www.ycombinator.com/companies/fabraix",
       "website": "https://fabraix.com"
     },
@@ -2798,13 +2810,13 @@
     },
     "https://generalcontextlabs.com": {
       "batch": "Summer 2026",
-      "company": "General Context Labs",
+      "company": "General Context",
       "description": "Building Products and Datasets for Frontier Models",
       "hiring_signal": false,
       "industry": "Consumer",
       "location": "San Francisco, CA, USA",
-      "size": 4,
-      "source": "https://www.ycombinator.com/companies/general-context-labs",
+      "size": 3,
+      "source": "https://www.ycombinator.com/companies/general-context",
       "website": "https://generalcontextlabs.com"
     },
     "https://gentle.health": {
@@ -5979,6 +5991,17 @@
       "source": "https://www.ycombinator.com/companies/preseen",
       "website": "https://preseen.com"
     },
+    "https://primarymade.com": {
+      "batch": "Summer 2025",
+      "company": "Primary",
+      "description": "Manufacturing superintelligence.",
+      "hiring_signal": false,
+      "industry": "Industrials",
+      "location": "San Francisco, CA, USA",
+      "size": 2,
+      "source": "https://www.ycombinator.com/companies/primary",
+      "website": "https://primarymade.com"
+    },
     "https://primordiant.com": {
       "batch": "Fall 2026",
       "company": "Primordiant",
@@ -6842,7 +6865,7 @@
       "hiring_signal": false,
       "industry": "Fintech",
       "location": "San Francisco, CA, USA",
-      "size": 4,
+      "size": 5,
       "source": "https://www.ycombinator.com/companies/shor",
       "website": "https://shorpay.com"
     },
@@ -8261,7 +8284,7 @@
     "https://verdictmachine.com": {
       "batch": "Summer 2026",
       "company": "Verdict Machine",
-      "description": "AI cybersecurity for financial institutions' digital assets",
+      "description": "The risk platform for digital assets, built around your organization.",
       "hiring_signal": false,
       "industry": "B2B",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -12006,7 +12029,7 @@
       "checked": "2026-12-27T20:41:32.824565+00:00",
       "company": "Salus",
       "description": "Guardrails to validate your agent's actions before they execute",
-      "hiring_signal": true,
+      "hiring_signal": false,
       "industry": "B2B",
       "location": "San Francisco, CA, USA",
       "size": 2,
@@ -12076,7 +12099,7 @@
       "batch": "Summer 2026",
       "company": "Verdant",
       "description": "AI Agents to Make Local Gov Efficient",
-      "hiring_signal": false,
+      "hiring_signal": true,
       "industry": "Government",
       "location": "New York City, NY, USA",
       "size": 2,
@@ -12418,9 +12441,9 @@
     "324b29cbea49439eb37033660e4324b3",
     "39faaac881984d88a37b668da6bdc88e"
   ],
-  "duplicates": 251,
-  "last_attempt": "2026-12-29T02:25:04.396695+00:00",
-  "last_success": "2026-12-29T02:25:04.396695+00:00",
+  "duplicates": 253,
+  "last_attempt": "2026-12-29T11:00:29.011552+00:00",
+  "last_success": "2026-12-29T11:00:29.011552+00:00",
   "latest": [],
   "records": {
     "0d20302975eb4d61be04cf7c82705d1c": {
@@ -14057,69 +14080,69 @@
   "sources": {
     "ashby:avent-industrial-inc": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:b3f30e622cf715e5d61a6d5610908f739ce14d77782d61d3968b4c5b5e3ba5b5\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:cosmic-robotics": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:268033e3ab1946d66fa2ce5c693ad5bee43ca47bb6459ab6e2a01c089a617498\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:eloquentai": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:c2d2f9dd23ba1064c151546cc9dc8f08f03618ccd6238d723e95a5bf2131a5d1\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:flai": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:ae307e7163a270c32afa568c14923ca8a99132142820ae3c0b54ae64c77fc597\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:gather": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:322099b34ebbe2a2e128a989930e2a9c7e42f2d47ca5632a8e707e86d3565e6f\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:hypercubic": {
       "active": [
         "ashby:hypercubic:3eccd189-8e95-4279-abf5-b790534fca2f"
       ],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:589f5afd950a3cd0f69820ff856aafb8510e6cf22b1878ade85b0adce9c88efa\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:idler": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:0d8bf9b9bbe00edd4a8c9d0b520e80c6eba9c5e55350e6fb06f101a922d47676\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:lapel": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:e6db89696e56e260fcb12b5ea13181c68ff2ea2fe08c98ae2310b8b04b75c6eb\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:perplexity": {
       "active": [
@@ -14135,11 +14158,11 @@
     },
     "ashby:polymath": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:f450c8b32b1ec1ae1f0ec901bd11cdcb21d97232fb2651be3ebbe23d52463d03\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:ramp": {
       "active": [
@@ -14158,22 +14181,22 @@
     },
     "ashby:sf-tensor": {
       "active": [],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:43640f086161c1a3e48f21db65483acc8739856674b953f8b8ccedb45cf979d7\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "ashby:uplane": {
       "active": [
         "ashby:uplane:49df14a1-3321-4e82-b85f-d0ecc51ef982",
         "ashby:uplane:81f8563e-1159-4600-9167-99279b570e05"
       ],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
         "If-None-Match": "W/\"job-board:4975f053321f98c0d86ecf0397ed17286a7c423c6a7a2e203ec53aecf68fa8ea\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "greenhouse:databricks": {
       "active": [
@@ -14227,52 +14250,52 @@
       "success": "2026-12-06T04:55:44.462055+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2025.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:42 GMT",
-        "If-None-Match": "\"6b31de36-3e74e\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:53 GMT",
+        "If-None-Match": "\"6b334335-3e773\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "https://yc-oss.github.io/api/batches/fall-2026.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:42 GMT",
-        "If-None-Match": "\"6b31de36-6c1af\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:57 GMT",
+        "If-None-Match": "\"6b334339-6c1af\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "https://yc-oss.github.io/api/batches/spring-2025.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:45 GMT",
-        "If-None-Match": "\"6b31de39-3acfd\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:53 GMT",
+        "If-None-Match": "\"6b334335-3acdf\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2025.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:45 GMT",
-        "If-None-Match": "\"6b31de39-4749a\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:57 GMT",
+        "If-None-Match": "\"6b334339-4746d\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "https://yc-oss.github.io/api/batches/summer-2026.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:45 GMT",
-        "If-None-Match": "\"6b31de39-60b3f\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:53 GMT",
+        "If-None-Match": "\"6b334335-608ae\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "https://yc-oss.github.io/api/batches/winter-2026.json": {
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {
-        "If-Modified-Since": "Mon, 28 Dec 2026 03:57:41 GMT",
-        "If-None-Match": "\"6b31de35-52da1\""
+        "If-Modified-Since": "Tue, 29 Dec 2026 05:20:53 GMT",
+        "If-None-Match": "\"6b334335-52da2\""
       },
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "lever:zoox": {
       "active": [
@@ -14307,17 +14330,17 @@
       "active": [
         "suli:Summer 2027"
       ],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {},
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     },
     "program:urap": {
       "active": [
         "urap:Spring 2027"
       ],
-      "attempt": "2026-12-29T02:25:04.396695+00:00",
+      "attempt": "2026-12-29T11:00:29.011552+00:00",
       "headers": {},
-      "success": "2026-12-29T02:25:04.396695+00:00"
+      "success": "2026-12-29T11:00:29.011552+00:00"
     }
   }
 }
