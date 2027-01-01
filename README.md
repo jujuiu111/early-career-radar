@@ -6,9 +6,9 @@ See [Setup](SETUP.md) for browser-only deployment, source coverage, and operatin
 
 <!-- radar:start -->
 
-Last scan with a successful source: **2027-01-01 12:23 AM PST**
+Last scan with a successful source: **2027-01-01 09:27 AM PST**
 
-**3** active opportunities · **742** startups in scope · **25** sources attempted · **271** repeat observations merged
+**3** active opportunities · **742** startups in scope · **25** sources attempted · **273** repeat observations merged
 
 ## New in the latest scan
 
@@ -66,6 +66,6 @@ Company profiles and directory-reported team sizes. Check the company’s career
 
 ## Source health
 
-- `program:suli` · HTTPError: HTTP Error 502: Bad Gateway
+All attempted sources responded successfully.
 
 <!-- radar:end -->
